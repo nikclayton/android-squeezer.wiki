@@ -10,9 +10,11 @@ If you would like to do this:
 
 - Follow the [Getting started as a translator](http://docs.transifex.com/introduction/translators) guide from Transifex to create an account if you don't already have one.
 
-- Open the Squeezer project at https://www.transifex.com/projects/p/squeezer/ at press the "Join Team" button. That will send a notification to us, and we will add you to the team.
+- Open the Squeezer project at https://www.transifex.com/projects/p/squeezer/ and press the "Join Team" button. That will send a notification to us, and we will add you to the team.
 
 - Follow the [Translating and reviewing content in the Transifex Editor](http://docs.transifex.com/tutorials/txeditor) tutorial to start translating content. When you get to the point where it asks you to select the resource to translate (in the Transifex UI), choose `strings.xml`.
+
+- Use the UI to pick the text that you want to translate, and submit a translation of that text in to your chosen language.
 
 ## Git / GitHub / Android Studio
 
